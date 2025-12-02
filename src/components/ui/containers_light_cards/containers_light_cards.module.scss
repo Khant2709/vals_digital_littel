@@ -1,0 +1,44 @@
+@use '@styles/variables' as *;
+@use '@styles/mixins' as *;
+
+.section {
+  @include section_with_title;
+}
+
+.grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+
+  @media (max-width: 600px) {
+    gap: 16px;
+  }
+}
+
+
+.card {
+  width: 100%;
+  max-width: 270px;
+
+  padding: 24px;
+  background: #f0f0f0;
+  border: 1px solid #d3d3d3;
+  border-radius: 4px;
+  box-sizing: border-box;
+
+  h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  p {
+    font-size: 18px;
+    font-weight: 300;
+  }
+
+  @media (max-width: 600px) {
+    max-width: 100%;
+  }
+}

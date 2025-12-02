@@ -1,0 +1,74 @@
+@font-face {
+    font-family: "OpenSans";
+    src: url("/font/OpenSans-Light.woff2") format("woff2"),
+    url("/font/OpenSans-Light.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "OpenSans";
+    src: url("/font/OpenSans-Regular.woff2") format("woff2"),
+    url("/font/OpenSans-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "OpenSans";
+    src: url("/font/OpenSans-Medium.woff2") format("woff2"),
+    url("/font/OpenSans-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "OpenSans";
+    src: url("/font/OpenSans-SemiBold.woff2") format("woff2"),
+    url("/font/OpenSans-SemiBold.woff") format("woff");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "OpenSans";
+    src: url("/font/OpenSans-Bold.woff2") format("woff2"),
+    url("/font/OpenSans-Bold.woff") format("woff");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+html,
+body {
+    max-width: 100vw;
+    overflow-x: hidden;
+    background: #ffffff;
+}
+
+body {
+    color: #000000;
+    font-family: "OpenSans", system-ui, sans-serif;
+    font-weight: 400;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+@media (max-width: 500px) {
+    .custom-toast {
+        max-width: 90vw;
+    }
+}

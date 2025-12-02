@@ -1,0 +1,155 @@
+@use 'styles/variables' as *;
+
+$size: 148px;
+$border-width: 13px;
+
+
+.section {
+  width: 100%;
+  position: relative;
+  background: $color_bg_grey;
+  padding: 64px 0;
+
+  @media (max-width: 768px) {
+    padding: 32px 0 48px;
+  }
+}
+
+.wave {
+  width: 100%;
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: $screen_w_max;
+  padding: 0 16px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+
+  text-align: center;
+
+  h2 {
+    font-size: 32px;
+    color: $color_text_second;
+  }
+
+  .text {
+    font-size: 18px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+  }
+
+  @media (max-width: 768px) {
+    gap: 24px;
+
+    h2 {
+      font-size: 24px;
+    }
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 48px;
+}
+
+
+.card {
+  font-size: 16px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.circle {
+  width: $size;
+  height: $size;
+  border-radius: 50%;
+  margin-bottom: 16px;
+
+  // Светло-серый фон для незакрашенной части
+  background: $color_bg_grey_light;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  // 🔥 Анимируемый Градиент
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+
+    // 1. Используем переменную --percent (анимируемую в JS)
+    $percent-in-degrees: calc(var(--percent, 0) * 3.6deg);
+
+    // 2. Создаем конический градиент:
+    //    - От 0deg до $percent-in-degrees - $color_green
+    //    - Дальше - transparent
+    background: conic-gradient(
+                    $color_green 0deg,
+                    $color_green $percent-in-degrees,
+                    transparent $percent-in-degrees,
+                    transparent 360deg
+    );
+  }
+
+  // 🔥 Внутренний круг (дырка в кольце)
+  &::after {
+    content: '';
+    position: absolute;
+    width: $size - ($border-width * 2);
+    height: $size - ($border-width * 2);
+    border-radius: 50%;
+    background: $color_bg_grey; // Цвет фона секции
+    z-index: 1;
+  }
+
+  p {
+    position: relative;
+    z-index: 2;
+    font-size: 28px;
+    font-weight: 700;
+    color: $color_green;
+    letter-spacing: 1px;
+  }
+}
+
+// Улучшение стилей для заголовков карточек
+.card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333; // Пример цвета
+}
+
+@media (max-width: 480px) {
+  .card {
+    font-size: 14px;
+
+    h3 {
+      font-size: 18px;
+    }
+  }
+}

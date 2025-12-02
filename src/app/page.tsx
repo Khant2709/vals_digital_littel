@@ -1,66 +1,38 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import {Suspense} from "react";
+
+import Hero from "@components/pages/home/hero/hero";
+import Introduction from "@components/pages/home/introduction/introduction";
+import About from "@components/pages/home/about/about";
+import ServicesContainer from "@components/ui/services/services_container";
+import Blog from "@components/pages/home/blog/blog";
+import Partners from "@components/pages/home/partners/partners";
+import Feedback from "@components/ui/feedback/feedback";
+
+import {jsonLd_home_page, meta_home_page} from "@meta/meta_home";
+import {mokDataServices} from "@constants/mok_data_services";
+import {mokDataBlogs} from "@constants/mok_data_blogs";
+
+
+export const metadata = meta_home_page;
 
 export default function Home() {
-  return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+    return (
+        <>
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{__html: JSON.stringify(jsonLd_home_page)}}
             />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+            <Suspense fallback={null}>
+                <main>
+                    <Hero/>
+                    <Introduction/>
+                    <About/>
+                    <ServicesContainer services={mokDataServices} title={'Наши услуги'} hasBtn={true}/>
+                    <Blog blogs={mokDataBlogs.slice(0, 6)}/>
+                    <Partners/>
+                    <Feedback title={'Вы еще думаете?'}/>
+                </main>
+            </Suspense>
+        </>
+    );
 }

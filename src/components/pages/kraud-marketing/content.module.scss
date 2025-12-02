@@ -1,0 +1,27 @@
+@use 'styles/variables' as *;
+@use 'styles/mixins' as *;
+
+.section {
+  @include section_with_title;
+}
+
+.text {
+  background: #f0f0f0;
+  border: 1px solid #d3d3d3;
+  box-sizing: border-box;
+  border-radius: 4px;
+  padding: 24px;
+}
+
+.grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+
+  article {
+    width: 100%;
+    max-width: 320px;
+  }
+}

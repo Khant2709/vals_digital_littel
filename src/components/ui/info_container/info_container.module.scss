@@ -1,0 +1,65 @@
+@use 'styles/variables' as *;
+@use 'styles/mixins' as *;
+
+.section {
+  @include section_with_title;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+  @media (max-width: 900px) {
+    flex-direction: column;
+    text-align: left;
+    gap: 28px;
+  }
+}
+
+.content_reverse {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-direction: row-reverse;
+
+  @media (max-width: 900px) {
+    flex-direction: column;
+    text-align: left;
+    gap: 28px;
+  }
+}
+
+.children {
+  max-width: 620px;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.55;
+  color: $color_text_second;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  ul {
+    margin-left: 12px;
+
+    li {
+      font-size: 16px;
+      margin-bottom: 2px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+
+.image {
+
+  @media (max-width: 600px) {
+    width: 100%;
+    height: auto;
+  }
+}

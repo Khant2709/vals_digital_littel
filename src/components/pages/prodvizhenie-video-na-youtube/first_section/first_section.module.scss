@@ -1,0 +1,55 @@
+@use "@styles/variables" as *;
+@use "@styles/mixins" as *;
+
+.section {
+  @include section_with_title;
+}
+
+.text_in_box {
+  @extend .text;
+  background: #f0f0f0;
+  border: 1px solid #d3d3d3;
+  box-sizing: border-box;
+  border-radius: 4px;
+  padding: 24px;
+  text-align: center;
+
+  @media (max-width: 768px) {
+    padding: 16px;
+  }
+}
+
+.text {
+  font-size: 18px;
+  font-weight: 300;
+
+  @media (max-width: 768px) {
+    font-size: 16px;
+  }
+}
+
+.grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+
+
+.card {
+  width: 100%;
+  max-width: 220px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  text-align: center;
+
+  img {
+    width: 80px;
+    height: 80px;
+  }
+}

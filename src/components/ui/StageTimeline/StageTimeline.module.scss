@@ -1,0 +1,48 @@
+@use '@styles/variables' as *;
+@use '@styles/mixins' as *;
+
+.section {
+  @include section_with_title;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #00b29b;
+  }
+}
+
+.stage {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.point {
+  width: 14px;
+  height: 14px;
+  background: #00b29b;
+  border-radius: 50%;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+  margin-left: -34px;
+}
+
+.text {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.4;
+}

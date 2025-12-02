@@ -1,0 +1,68 @@
+@use 'styles/variables' as *;
+@use 'styles/mixins' as *;
+
+.section {
+  @include section_with_title;
+}
+
+.text {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.4;
+  text-align: center;
+
+  p:first-child {
+    margin-bottom: 24px;
+  }
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  padding: 24px;
+  background: #f0f0f0;
+  border: 1px solid #d3d3d3;
+  border-radius: 4px;
+  box-sizing: border-box;
+
+  h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  ul {
+    font-size: 16px;
+    font-weight: 300;
+    padding-left: 24px;
+
+    li {
+      margin-bottom: 4px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .text {
+    font-size: 16px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 16px;
+
+    h3 {
+      font-size: 16px;
+    }
+
+    ul {
+      font-size: 14px;
+    }
+  }
+}

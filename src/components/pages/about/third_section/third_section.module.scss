@@ -1,0 +1,80 @@
+@use 'styles/variables' as *;
+
+.section {
+  width: 100%;
+  max-width: $screen_w_max_pad;
+  padding: 0 16px;
+  margin: 64px auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+
+.title {
+  font-size: 32px;
+  color: $color_text_second;
+  text-align: center;
+}
+
+
+.grid {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+
+.card {
+  background: #f0f0f0;
+  border: 1px solid #d3d3d3;
+  border-radius: 4px;
+  padding: 24px;
+}
+
+
+.card_header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-bottom: 24px;
+
+  img {
+    width: 56px;
+    height: 56px;
+  }
+}
+
+
+.description {
+  font-size: 18px;
+  font-weight: 300;
+}
+
+
+@media (max-width: 480px) {
+  .card {
+    padding: 16px;
+  }
+
+
+  .card_header {
+    margin-bottom: 16px;
+
+    h3 {
+      font-size: 17px;
+    }
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  .description {
+    font-size: 16px;
+  }
+}

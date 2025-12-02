@@ -1,0 +1,19 @@
+@use 'styles/variables' as *;
+@use 'styles/mixins' as *;
+
+
+.section {
+  @include section_with_title;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+
+  @media (max-width: 768px) {
+    gap: 8px;
+  }
+}

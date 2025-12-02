@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /favicon.ico
+
+# Host
+Host: https://valsdigital.ru/
+
+# Sitemaps
+Sitemap: https://valsdigital.ru/sitemap.xml

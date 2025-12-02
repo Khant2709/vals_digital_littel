@@ -1,0 +1,72 @@
+@use '@styles/variables' as *;
+@use '@styles/mixins' as *;
+
+$border_radius_base: 4px;
+
+
+.section {
+  width: 100%;
+  padding: 48px 16px;
+  margin: 80px auto 0;
+  background: #e1e1e1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  position: relative;
+
+  h2 {
+    font-size: 32px;
+    color: $color_text_second;
+    text-align: center;
+  }
+
+  @media (max-width: 768px) {
+
+
+    h2 {
+      font-size: 24px;
+    }
+  }
+}
+
+.wave {
+  @include wave_top;
+}
+
+.inner {
+  width: 100%;
+  max-width: $screen_w_max;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  border-radius: $border_radius_base;
+  text-align: left;
+
+  // Медиазапрос для мобильных устройств: стекирование
+  @media (max-width: 900px) {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.image {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin-top: -32px;
+
+  @media (max-width: 1024px) {
+    margin-top: 0;
+    max-width: 400px;
+  }
+}
+

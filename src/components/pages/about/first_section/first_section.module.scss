@@ -1,0 +1,90 @@
+@use 'styles/variables' as *;
+
+.section {
+  width: 100%;
+  position: relative;
+  background: $color_bg_grey;
+  padding: 64px 0;
+}
+
+.wave {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: $screen_w_max;
+  padding: 0 16px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+
+.title {
+  font-size: 32px;
+  color: $color_text_second;
+}
+
+
+.main_container {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+
+  @media (max-width: 900px) {
+    flex-direction: column-reverse;
+  }
+}
+
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.4;
+
+  strong {
+    font-weight: 700;
+    color: $color_text_accent;
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 24px;
+
+    li {
+      margin-bottom: 8px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    font-size: 16px;
+    gap: 14px;
+  }
+}
+
+
+.img {
+  width: 550px;
+  height: auto;
+
+  @media (max-width: 1024px) {
+    width: 100%;
+    max-width: 450px;
+  }
+}

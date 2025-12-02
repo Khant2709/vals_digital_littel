@@ -1,0 +1,61 @@
+@use 'styles/variables' as *;
+@use 'styles/mixins' as *;
+
+
+.section {
+  @include section_with_title;
+}
+
+.inner {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+
+  @media (max-width: 1024px) {
+    flex-direction: column-reverse;
+  }
+}
+
+.content {
+  width: 100%;
+
+  p {
+    font-size: 18px;
+    font-weight: 300;
+    margin-bottom: 24px;
+  }
+}
+
+.btn {
+  display: block;
+  box-sizing: border-box;
+  text-align: center;
+  font-weight: 300 !important;
+  font-size: 18px;
+  line-height: 1.2;
+  max-width: 195px;
+}
+
+.img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  align-self: center;
+}
+
+@media (max-width: 768px) {
+  .section {
+    h2 {
+      font-size: 24px;
+    }
+  }
+
+  .content {
+    p {
+      font-size: 16px;
+    }
+  }
+}
