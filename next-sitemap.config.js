@@ -1,5 +1,5 @@
 module.exports = {
-    siteUrl: 'https://valsdigital.ru/',
+    siteUrl: 'https://valsgroup.ru/',
     generateRobotsTxt: true,
     sitemapSize: 50000,
     changefreq: 'weekly',
@@ -16,8 +16,8 @@ module.exports = {
             },
         ],
         additionalSitemaps: [
-            'https://valsdigital.ru/sitemap.xml',
+            'https://valsgroup.ru/sitemap.xml',
         ],
-        host: 'https://valsdigital.ru',
+        host: 'https://valsgroup.ru',
     }
 };

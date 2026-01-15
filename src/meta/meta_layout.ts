@@ -41,7 +41,7 @@ export const metaData_layout = {
         },
     },
     verification: {                                                                                                     // Метки для подтверждения владения сайтом в Google/Yandex.
-        yandex: "d1fb8f1c120a349c", // Добавьте после регистрации
+        yandex: "f1050697e317e48a",
     },
     assets: [                                                                                                           // (Не стандарт) — твоя вспомогательная логика. (не нужно)
         `${SITE_URL}/public`,
@@ -89,7 +89,7 @@ export const jsonLD_layout = {
 
     "sameAs": [
         "https://t.me/valsD_bot",
-        "https://wa.me/79676485097"
+        // "https://wa.me/79676485097"
     ],
 
     "founder": "V_K_H",

@@ -62,7 +62,7 @@
 .contacts {
   width: 100%;
   display: flex;
-  align-items: center;
+  flex-direction: column;
   gap: 12px;
 
   @media (max-width: 480px) {
@@ -71,12 +71,20 @@
   }
 }
 
-.wrapper_icons {
+.phone {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
+  margin-bottom: -8px;
+
+  img {
+    width: 24px;
+    height: auto;
+    margin-top: 3px;
+  }
 }
 
+// FORM SECTION
 .second_row {
   width: 100%;
   margin-top: 48px;
@@ -92,31 +100,16 @@
   gap: 16px;
 }
 
-.mini_form {
+.company_data {
+  color: white;
+  margin-bottom: -8px;
+
   display: flex;
   align-items: center;
   gap: 12px;
 
-  input {
-    min-width: 270px;
-    font-size: 16px;
-    padding: 10px 12px;
-    color: rgba(0, 0, 0, .3);
-    background: #e1e1e1;
-    border-radius: 6px;
-    border: none;
-  }
-
-  button {
-    height: 100%;
-    padding: 6px 12px;
-    background: $color_text_accent;
-    border-radius: 6px;
-    border: none;
-
-    &:hover {
-      opacity: 0.8;
-      cursor: pointer;
-    }
+  @media (max-width: 480px) {
+    flex-direction: column;
+    gap: 4px;
   }
 }

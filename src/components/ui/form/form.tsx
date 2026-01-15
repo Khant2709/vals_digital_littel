@@ -1,14 +1,8 @@
 "use client";
 
-import React, {
-    useState,
-    ChangeEvent,
-    FormEvent,
-    forwardRef
-} from "react";
+import React, {useState, ChangeEvent, FormEvent, forwardRef} from "react";
 import {IMaskInput} from "react-imask";
 import styles from "./form.module.scss";
-import Link from "next/link";
 import {notifyShowToast} from "@utils/showToast";
 
 interface FormState {
@@ -59,7 +53,7 @@ const Form: React.FC<Props> = ({isModal, params, closeModal}) => {
         lastName: "",
         phone: "",
         email: "",
-        agreement: true
+        agreement: false
     });
     const [isDisabled, setIsDisabled] = useState<boolean>(false);
 
@@ -129,7 +123,7 @@ const Form: React.FC<Props> = ({isModal, params, closeModal}) => {
         notifyShowToast("info", 'Заявка отправлена');
 
         try {
-            const res = await fetch("https://valsdigital.ru/api/notify", {
+            const res = await fetch("https://api.valsgroup.ru/api/notify", {
                 method: "POST",
                 headers: {"Content-Type": "application/json"},
                 body: JSON.stringify({
@@ -196,7 +190,7 @@ const Form: React.FC<Props> = ({isModal, params, closeModal}) => {
                     />
                     <label htmlFor="agreement" className={styles.checkboxLabel}>
                         Я соглашаюсь и принимаю условия{" "}
-                        <Link href="/privacy">политики конфиденциальности</Link>
+                        <a href="/privacy" target="_blank" rel="noopener noreferrer">политики конфиденциальности</a>
                     </label>
                 </div>
 

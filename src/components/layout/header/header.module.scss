@@ -65,6 +65,17 @@
   a:first-child:hover {
     color: $color_text_accent;
   }
+
+  a:last-child {
+    position: relative;
+
+    span {
+      font-size: 13px;
+      position: absolute;
+      top: -3px;
+      right: -6px;
+    }
+  }
 }
 
 .burger {
@@ -233,6 +244,17 @@
   display: flex;
   align-items: center;
   gap: 12px;
+
+  a:last-child {
+    position: relative;
+
+    span {
+      font-size: 13px;
+      position: absolute;
+      top: -3px;
+      right: -6px;
+    }
+  }
 }
 
 

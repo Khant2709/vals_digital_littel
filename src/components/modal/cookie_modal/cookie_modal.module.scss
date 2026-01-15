@@ -1,0 +1,80 @@
+.cookieModal {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center;
+
+  // анимация
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+
+  &.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  &.hide {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+.cookieContent {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px 20px;
+
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+
+  p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #333;
+
+    a {
+      color: #0070f3;
+      text-decoration: underline;
+
+      &:hover {
+        text-decoration: none;
+      }
+    }
+  }
+
+  button {
+    background: #0070f3;
+    color: #fff;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+
+    &:hover {
+      background: #005bb5;
+    }
+  }
+}
+
+
+
+
+

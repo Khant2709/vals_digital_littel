@@ -92,9 +92,5 @@ export const jsonLd_contacts = [
                 "value": "1232300068483"
             }
         ],
-        "sameAs": [
-            "https://t.me/valsD_bot",
-            "https://wa.me/79676485097"
-        ]
     }
 ];

@@ -116,6 +116,93 @@
 }
 
 // Страницы приватности и статьи блог
+.window_privacy {
+  width: 100%;
+  max-width: 1222px;
+  padding: 64px 16px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    padding: 48px 0;
+  }
+}
+
+.section_privacy {
+  margin-top: 64px;
+
+  @media (max-width: 480px) {
+    margin-top: 48px;
+  }
+}
+
+.container_privacy {
+  max-width: 1392px;
+  padding: 0 16px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title_privacy {
+  font-size: 32px;
+  font-weight: 500;
+  text-transform: uppercase;
+
+  @media (max-width: 768px) {
+    font-size: 28px;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 20px;
+  }
+}
+
+.content_privacy {
+  font-size: 16px;
+
+  h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 24px 0 8px;
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+    margin-top: 8px;
+
+    li {
+      margin-bottom: 4px;
+    }
+  }
+
+  a {
+    color: #00b29b;
+    text-decoration: underline;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 14px;
+
+    h3 {
+      font-size: 20px;
+      margin: 16px 0 6px;
+    }
+
+    ul {
+      padding-left: 1rem;
+
+      li {
+        margin-bottom: 2px;
+      }
+    }
+  }
+}
+
+
+// OLD SETTING, DONT DELETE
 .main_privacy {
   width: 100%;
   max-width: 1222px;

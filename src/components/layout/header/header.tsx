@@ -46,9 +46,6 @@ const Header: React.FC = () => {
                         <a href={'https://t.me/valsD_bot'}>
                             <Image src={tg} alt={'telegram'}/>
                         </a>
-                        <a href={'https://wa.me/79676485097'}>
-                            <Image src={wt} alt={'WhatsApp'}/>
-                        </a>
                     </div>
 
                     {/* АДАПТИВ */}
@@ -69,7 +66,7 @@ const Header: React.FC = () => {
 
 export default Header;
 
-const SiteBar:React.FC<{currentPath: string}> = ({currentPath}) => (
+const SiteBar: React.FC<{ currentPath: string }> = ({currentPath}) => (
     <>
         {
             navigation.map((item) => (
@@ -84,9 +81,6 @@ const SiteBar:React.FC<{currentPath: string}> = ({currentPath}) => (
             <a href={'tel:78612132383'} target={'_blank'} rel={'noreferrer'}>+7(861) 213-23-83</a>
             <a href={'https://t.me/valsD_bot'}>
                 <Image src={tg} alt={'telegram'}/>
-            </a>
-            <a href={'https://wa.me/79676485097'}>
-                <Image src={wt} alt={'WhatsApp'}/>
             </a>
         </div>
     </>

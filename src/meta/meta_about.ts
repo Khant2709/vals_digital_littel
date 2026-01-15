@@ -84,9 +84,5 @@ export const jsonLd_about = [
             "@type": "PostalAddress",
             "addressCountry": "RU"
         },
-        "sameAs": [
-            "https://t.me/valsD_bot",
-            "https://wa.me/79676485097"
-        ]
     }
 ];
